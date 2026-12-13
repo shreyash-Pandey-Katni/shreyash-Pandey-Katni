@@ -139,8 +139,5 @@ You can run one of my models in your browser at [shreyash.co.in/lab](https://shr
 <br />
 <br />
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=shreyash-pandey-katni" alt="shreyash-pandey-katni" /></a> </p>
 
 [![Shreyash's Github Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=shreyash-Pandey-Katni&count_private=true&theme=dracula&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
-
-![snake gif](https://github.com/shreyash-Pandey-Katni/shreyash-Pandey-Katni/blob/output/github-contribution-grid-snake.gif)
