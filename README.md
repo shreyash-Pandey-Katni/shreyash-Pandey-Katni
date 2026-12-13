@@ -138,6 +138,3 @@ You can run one of my models in your browser at [shreyash.co.in/lab](https://shr
 <br />
 <br />
 <br />
-
-
-[![Shreyash's Github Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=shreyash-Pandey-Katni&count_private=true&theme=dracula&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
